@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Latihan CRUD Web Storage, debugging, dan audit kualitas PSWI Minggu 12 Sesi 3.">
+    <title>Halaman Pertama Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Selamat Datang</h1>
+        <p>Halaman pertama Pengembangan Situs Web I.</p>
+    </header>
+
+    <main>
+        <section aria-labelledby="heading-crud">
+            <h2 id="heading-crud">Daftar Peserta</h2>
+
+            <form id="form-peserta">
+                <label for="nama">Nama (wajib)</label>
+                <input id="nama" name="nama" type="text" autocomplete="off" required>
+                <button type="submit">Tambah</button>
+            </form>
+
+            <div class="aksi-tambahan">
+                <button id="reset" type="button">Reset data latihan</button>
+                <button type="button" id="greeting-button">Tampilkan salam</button>
+            </div>
+
+            <p id="pesan" role="status" aria-live="polite"></p>
+            <ul id="daftar"></ul>
+        </section>
+
+        <section aria-labelledby="heading-profil">
+            <h2 id="heading-profil">Profil Singkat</h2>
+            <p>Nama saya Johannes Hutagalung. Saya sedang belajar web.</p>
+        </section>
+
+        <section aria-labelledby="heading-media">
+            <h2 id="heading-media">HTML Image</h2>
+            <figure>
+                <img src="gambar/cr7.jpeg" width="100" height="200" alt="gambar ronaldo">
+                <figcaption>Contoh elemen gambar berdimensi tetap dan teks alternatif deskriptif.</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <script src="main.js" defer></script>
+</body>
+
+</html>

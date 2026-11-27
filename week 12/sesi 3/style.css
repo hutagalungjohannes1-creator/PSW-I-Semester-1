@@ -1,0 +1,160 @@
+:root {
+    --bg-halaman: #f4f6f9;
+    --bg-kartu: #ffffff;
+    --teks-utama: #1f2937;
+    --teks-sekunder: #4b5563;
+    --aksen: #1d4ed8;
+    --aksen-hover: #1e40af;
+    --teks-tombol: #ffffff;
+    --border: #d1d5db;
+    --fokus: #f59e0b;
+    --sukses: #166534;
+    --bahaya: #991b1b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 52rem;
+    margin: 0 auto;
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--teks-utama);
+    background: var(--bg-halaman);
+}
+
+header,
+main section {
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    background: var(--bg-kartu);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+h1 {
+    margin: 0 0 0.25rem;
+    font-size: 1.75rem;
+    color: var(--teks-utama);
+}
+
+h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+    color: var(--teks-utama);
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    padding: 0.5rem 0.65rem;
+    border: 1px solid #6b7280;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: var(--teks-utama);
+    background: var(--bg-kartu);
+}
+
+button {
+    padding: 0.5rem 0.85rem;
+    color: var(--teks-tombol);
+    background: var(--aksen);
+    border: 1px solid transparent;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--aksen-hover);
+}
+
+:is(input, button, a):focus-visible {
+    outline: 3px solid var(--fokus);
+    outline-offset: 2px;
+}
+
+.aksi-tambahan {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+#pesan {
+    min-height: 1.5rem;
+    margin-top: 0.75rem;
+    font-weight: bold;
+    color: var(--sukses);
+}
+
+#pesan.pesan-error {
+    color: var(--bahaya);
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+    margin: 0.5rem 0 0;
+}
+
+ul li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #e5e7eb;
+    max-width: 34rem;
+}
+
+.nama-peserta {
+    flex: 1 1 12rem;
+    overflow-wrap: anywhere;
+}
+
+.item-aksi {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.item-aksi button {
+    padding: 0.3rem 0.65rem;
+    font-size: 0.875rem;
+}
+
+.input-edit {
+    flex: 1 1 10rem;
+    padding: 0.3rem 0.5rem;
+    font-size: 0.95rem;
+}
+
+figure {
+    margin: 0;
+}
+
+figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+    color: var(--teks-sekunder);
+}
